@@ -1,0 +1,165 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  width: 100%;
+  top: 0;
+  left: 0;
+
+  background: #ededed1b;
+  backdrop-filter: blur(10px);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 1000;
+}
+
+.header a {
+  color: rgba(255, 201, 25, 0.678);
+  text-decoration: none;
+  margin-left: 10px;
+  margin-right: 10px;
+  font-size: 20px;
+}
+
+.header a:hover {
+  color: #3a9ae9;
+}
+
+.banner-text h1 {
+  font-size: clamp(24px, 5vw, 60px);
+  margin-bottom: 10px;
+}
+
+.banner-text h2 {
+  font-size: clamp(18px, 3vw, 36px);
+  margin-bottom: 20px;
+}
+
+.banner-text p {
+  font-size: clamp(14px, 2.5vw, 28px);
+  margin-bottom: 20px;
+}
+.banner {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  background: url("../img/rebannary.png") no-repeat center center/cover;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center; /* vertical center */
+  text-align: center;
+  color: white;
+}
+.banner-text {
+  margin-top: 50px;
+  color: white;
+}
+#About h2 {
+  font-family: fantasy;
+}
+.rooms h2 {
+  font-family: fantasy;
+}
+.Menu h2 {
+  font-family: fantasy;
+}
+.contact h2 {
+  font-family: fantasy;
+}
+img {
+  max-width: 100%;
+}
+.GDAbout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.GDAbout img {
+  width: 100%;
+}
+
+.Menu {
+  display: flex;
+  flex-wrap: wrap;
+}
+.threefirst > .container,
+.secondthree > .container {
+  height: calc(33.33% - 1.5rem);
+  display: flex;
+}
+
+.threefirst .card,
+.secondthree .card {
+  width: 100%;
+}
+.contactl ul li a {
+  text-decoration: none;
+  text-align: center;
+  font-size: 20px;
+  color: rgb(100, 133, 253);
+}
+.contactl ul li {
+  list-style: none;
+  padding: 10px 10px;
+  font-size: 20 px;
+}
+.contactl ul {
+  margin-top: 20px;
+}
+
+.contactl ul li a i {
+  font-size: 24px;
+  margin-right: 15px;
+}
+.contactl ul li a:hover {
+  color: #ffb310;
+}
+.footer {
+  background-color: #3a9ae970;
+}
+.home-btn {
+  position: fixed;
+  top: 55px;
+  right: 20px;
+  font-size: clamp(14px, 2vw, 22px);
+  border-radius: 50%;
+  text-decoration: none;
+  z-index: 1000;
+  transition: 0.3s;
+  background-color: rgba(255, 255, 255, 0.588);
+  align-items: center;
+  justify-content: center;
+}
+.home-btn:hover {
+  background-color: #589bff89;
+  color: #fff;
+}
+
+@media (max-width: 576px) {
+  .home-btn {
+    top: 55px;
+    right: 10px;
+    font-size: 14px;
+    padding: 8px 10px;
+  }
+}
+.header {
+  display: flex;
+  justify-content: space-between; /* Spreads them out to the edges */
+  align-items: center;
+  width: 100%;
+  padding: 0 5px;                /* Tiny bit of space at the screen edges */
+  box-sizing: border-box;
+}
+
+.header a {
+  flex: 1 1 auto;                /* Allows them to grow and shrink equally */
+  font-size: 13px;               /* Small enough to fit on 380px */
+  text-align: center;
+  padding: 10px 2px;             /* Reduces side-to-side padding significantly */
+  white-space: nowrap;           /* Prevents words from breaking awkwardly */
+}
